@@ -1,0 +1,16 @@
+streamlit
+langchain
+langchain-groq
+langchain-huggingface
+huggingface-hub
+langchain-community
+langchain-pinecone
+pinecone-client
+langgraph
+langgraph-checkpoint-postgres
+psycopg[binary,pool]
+pypdf
+ddgs
+python-dotenv
+requests
+langchain-text-splitters
